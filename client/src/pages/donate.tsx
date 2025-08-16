@@ -1,17 +1,84 @@
 import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
-import { useState } from "react";
+import { useState, useEffect } from "react";
+import { useStripe, Elements, PaymentElement, useElements } from '@stripe/react-stripe-js';
+import { loadStripe } from '@stripe/stripe-js';
 import { Heart, Hammer, Wrench, Zap, DollarSign } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Link } from "wouter";
+import { apiRequest } from "@/lib/queryClient";
+import { useToast } from "@/hooks/use-toast";
+
+// Make sure to call `loadStripe` outside of a component's render to avoid
+// recreating the `Stripe` object on every render.
+if (!import.meta.env.VITE_STRIPE_PUBLIC_KEY) {
+  throw new Error('Missing required Stripe key: VITE_STRIPE_PUBLIC_KEY');
+}
+const stripePromise = loadStripe(import.meta.env.VITE_STRIPE_PUBLIC_KEY);
+
+const CheckoutForm = ({ amount }: { amount: number }) => {
+  const stripe = useStripe();
+  const elements = useElements();
+  const { toast } = useToast();
+  const [isProcessing, setIsProcessing] = useState(false);
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+
+    if (!stripe || !elements) {
+      return;
+    }
+
+    setIsProcessing(true);
+
+    const { error } = await stripe.confirmPayment({
+      elements,
+      confirmParams: {
+        return_url: window.location.origin + "/donate",
+      },
+    });
+
+    setIsProcessing(false);
+
+    if (error) {
+      toast({
+        title: "Payment Failed",
+        description: error.message,
+        variant: "destructive",
+      });
+    } else {
+      toast({
+        title: "Payment Successful",
+        description: "Thank you for your donation to the Colorado Tiny Homes Initiative!",
+      });
+    }
+  };
+
+  return (
+    <form onSubmit={handleSubmit} className="space-y-6">
+      <PaymentElement />
+      <Button
+        type="submit"
+        className="w-full bg-primary text-white hover:bg-primary/90 text-lg font-semibold py-4 shadow-md"
+        disabled={!stripe || isProcessing}
+        data-testid="button-donate-submit"
+      >
+        <Heart className="w-5 h-5 mr-2" />
+        {isProcessing ? 'Processing...' : `Donate $${amount}`}
+      </Button>
+    </form>
+  );
+};
 
 export default function Donate() {
   const [selectedAmount, setSelectedAmount] = useState<number | null>(null);
   const [customAmount, setCustomAmount] = useState("");
   const [frequency, setFrequency] = useState("one-time");
+  const [clientSecret, setClientSecret] = useState("");
+  const [showPayment, setShowPayment] = useState(false);
 
   const predefinedAmounts = [50, 100, 250, 500];
 
@@ -25,10 +92,27 @@ export default function Donate() {
     setSelectedAmount(null);
   };
 
-  const handleDonate = () => {
-    // In a real implementation, this would integrate with a payment processor like Stripe
-    alert("This would integrate with a payment processor like Stripe. Thank you for your interest in donating!");
+  const handleDonate = async () => {
+    const amount = parseFloat(customAmount);
+    if (!amount || amount < 1) {
+      alert('Please enter a valid donation amount of at least $1');
+      return;
+    }
+
+    try {
+      const response = await apiRequest("POST", "/api/create-payment-intent", { 
+        amount: amount 
+      });
+      const data = await response.json();
+      setClientSecret(data.clientSecret);
+      setShowPayment(true);
+    } catch (error) {
+      console.error('Error creating payment intent:', error);
+      alert('There was an error setting up the payment. Please try again.');
+    }
   };
+
+  const donationAmount = parseFloat(customAmount) || 0;
 
   return (
     <div className="min-h-screen">
@@ -103,14 +187,37 @@ export default function Donate() {
                   </div>
 
                   {/* Donate Button */}
-                  <Button
-                    className="w-full bg-primary text-white hover:bg-primary/90 text-lg font-semibold py-4 shadow-md"
-                    onClick={handleDonate}
-                    data-testid="button-donate-submit"
-                  >
-                    <Heart className="w-5 h-5 mr-2" />
-                    Donate Now
-                  </Button>
+                  {!showPayment ? (
+                    <Button
+                      className="w-full bg-primary text-white hover:bg-primary/90 text-lg font-semibold py-4 shadow-md"
+                      onClick={handleDonate}
+                      data-testid="button-donate-submit"
+                      disabled={!customAmount || parseFloat(customAmount) < 1}
+                    >
+                      <Heart className="w-5 h-5 mr-2" />
+                      Continue to Payment
+                    </Button>
+                  ) : null}
+
+                  {/* Stripe Payment Form */}
+                  {showPayment && clientSecret && (
+                    <div className="mt-6 p-4 border rounded-lg bg-gray-50">
+                      <h3 className="text-lg font-semibold mb-4">Complete Your Donation</h3>
+                      <Elements stripe={stripePromise} options={{ clientSecret }}>
+                        <CheckoutForm amount={donationAmount} />
+                      </Elements>
+                      <Button
+                        variant="ghost"
+                        onClick={() => {
+                          setShowPayment(false);
+                          setClientSecret("");
+                        }}
+                        className="mt-4 text-sm"
+                      >
+                        ← Back to amount selection
+                      </Button>
+                    </div>
+                  )}
 
                   {/* Security Notice */}
                   <div className="mt-6 text-center">
