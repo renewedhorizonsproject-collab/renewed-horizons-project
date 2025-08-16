@@ -37,9 +37,9 @@ export default function Donate() {
       <div className="pt-24 pb-20 bg-gradient-to-b from-green-50 to-neutral">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h1 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6">Help Us Build Hope</h1>
+            <h1 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6">Help Us Reach Our First Goal</h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-              Since we already own the land, 100% of your donation goes directly to building materials, infrastructure, and construction. Every dollar makes a real difference.
+              We need $20,000 to install a well and septic system - the essential infrastructure that will allow us to start building tiny homes. Since we already own the land, 100% of your donation goes directly to this critical infrastructure.
             </p>
           </div>
 
@@ -139,8 +139,8 @@ export default function Donate() {
                       <Hammer className="text-white" />
                     </div>
                     <div>
-                      <div className="font-semibold text-gray-800">$50 - Building Materials</div>
-                      <div className="text-sm text-gray-600">Lumber, insulation, or roofing materials</div>
+                      <div className="font-semibold text-gray-800">$50 - Well Installation</div>
+                      <div className="text-sm text-gray-600">Helps fund drilling and water system setup</div>
                     </div>
                   </div>
                   <div className="flex items-center">
@@ -148,8 +148,8 @@ export default function Donate() {
                       <Wrench className="text-white" />
                     </div>
                     <div>
-                      <div className="font-semibold text-gray-800">$250 - Plumbing & Electrical</div>
-                      <div className="text-sm text-gray-600">Essential utilities for one tiny home</div>
+                      <div className="font-semibold text-gray-800">$250 - Septic System</div>
+                      <div className="text-sm text-gray-600">Essential waste management infrastructure</div>
                     </div>
                   </div>
                   <div className="flex items-center">
@@ -157,8 +157,8 @@ export default function Donate() {
                       <Zap className="text-white" />
                     </div>
                     <div>
-                      <div className="font-semibold text-gray-800">$500 - Solar Installation</div>
-                      <div className="text-sm text-gray-600">Clean energy system for sustainability</div>
+                      <div className="font-semibold text-gray-800">$500 - Infrastructure Fund</div>
+                      <div className="text-sm text-gray-600">Major contribution toward our $20K goal</div>
                     </div>
                   </div>
                 </CardContent>
@@ -171,23 +171,23 @@ export default function Donate() {
                 </CardHeader>
                 <CardContent className="space-y-3">
                   <div className="flex justify-between items-center">
-                    <span className="text-gray-600">Building Materials</span>
-                    <span className="font-semibold text-gray-800">65%</span>
+                    <span className="text-gray-600">Well Installation</span>
+                    <span className="font-semibold text-gray-800">60%</span>
                   </div>
                   <div className="w-full bg-gray-200 rounded-full h-2">
-                    <div className="bg-primary h-2 rounded-full" style={{width: "65%"}}></div>
+                    <div className="bg-primary h-2 rounded-full" style={{width: "60%"}}></div>
                   </div>
                   
                   <div className="flex justify-between items-center">
-                    <span className="text-gray-600">Infrastructure (Wells, Solar)</span>
-                    <span className="font-semibold text-gray-800">25%</span>
+                    <span className="text-gray-600">Septic System</span>
+                    <span className="font-semibold text-gray-800">30%</span>
                   </div>
                   <div className="w-full bg-gray-200 rounded-full h-2">
-                    <div className="bg-accent h-2 rounded-full" style={{width: "25%"}}></div>
+                    <div className="bg-accent h-2 rounded-full" style={{width: "30%"}}></div>
                   </div>
                   
                   <div className="flex justify-between items-center">
-                    <span className="text-gray-600">Construction Labor</span>
+                    <span className="text-gray-600">Permits & Professional Services</span>
                     <span className="font-semibold text-gray-800">10%</span>
                   </div>
                   <div className="w-full bg-gray-200 rounded-full h-2">
@@ -225,7 +225,7 @@ export default function Donate() {
                 </CardHeader>
                 <CardContent>
                   <p className="text-gray-600 mb-4">
-                    "I purchased this 100-acre property with my own funds because I believe deeply in this mission. Every single donation you make goes directly to construction materials and building infrastructure—not land costs, not administrative overhead."
+                    "I purchased this 100-acre property with my own funds because I believe deeply in this mission. We've completed land clearing and preparation. Now every single donation goes directly to our $20,000 goal for well and septic installation—not land costs, not administrative overhead."
                   </p>
                   <p className="text-sm text-gray-500 italic">
                     - Colorado Tiny Homes Initiative Founder

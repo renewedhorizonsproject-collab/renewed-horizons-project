@@ -34,7 +34,7 @@ export default function HomePage() {
             <div className="order-1 md:order-2">
               <h3 className="text-2xl font-bold text-gray-800 mb-4">The Land is Ready</h3>
               <p className="text-gray-600 mb-6 leading-relaxed">
-                We already own 100 acres of beautiful land in Colorado, strategically located near the Rio Grande River. This provides natural water access, stunning views, and a peaceful environment for our future residents to heal and grow.
+                We own 100 acres of beautiful land in Colorado near the Rio Grande River, and we've completed the initial site preparation. Trees have been cleared and the land is leveled and ready. Now we need to install water and septic systems before we can start building homes.
               </p>
               <div className="space-y-4">
                 <div className="flex items-center">

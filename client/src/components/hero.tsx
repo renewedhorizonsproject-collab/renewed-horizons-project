@@ -19,7 +19,7 @@ export default function Hero() {
               Building Hope, Creating Homes
             </h1>
             <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-              Help us transform 100 acres of Colorado land near the Rio Grande River into a safe, dignified village of tiny homes for those experiencing homelessness.
+              Help us reach our first milestone: $20,000 to install water and septic systems on our 100-acre Colorado property. Land preparation is complete - now we need essential infrastructure to start building tiny homes.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 mb-8">
               <Link href="/donate">
@@ -46,11 +46,11 @@ export default function Hero() {
             <div className="grid grid-cols-3 gap-6 pt-8">
               <div className="text-center">
                 <div className="text-2xl font-bold text-primary" data-testid="stat-acres">100</div>
-                <div className="text-sm text-gray-600">Acres of Land</div>
+                <div className="text-sm text-gray-600">Acres Ready</div>
               </div>
               <div className="text-center">
-                <div className="text-2xl font-bold text-primary" data-testid="stat-homes">50+</div>
-                <div className="text-sm text-gray-600">Planned Homes</div>
+                <div className="text-2xl font-bold text-primary" data-testid="stat-goal">$20K</div>
+                <div className="text-sm text-gray-600">First Goal</div>
               </div>
               <div className="text-center">
                 <div className="text-2xl font-bold text-primary" data-testid="stat-percentage">100%</div>

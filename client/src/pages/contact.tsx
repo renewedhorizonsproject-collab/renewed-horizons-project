@@ -215,7 +215,6 @@ export default function Contact() {
                                 <SelectValue placeholder="Select a topic" />
                               </SelectTrigger>
                               <SelectContent>
-                                <SelectItem value="">Select a topic</SelectItem>
                                 <SelectItem value="donation">Questions about donations</SelectItem>
                                 <SelectItem value="volunteer">Volunteer opportunities</SelectItem>
                                 <SelectItem value="partnership">Partnership inquiry</SelectItem>

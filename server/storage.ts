@@ -32,27 +32,27 @@ export class MemStorage implements IStorage {
     const samplePosts: BlogPost[] = [
       {
         id: randomUUID(),
-        title: "Foundation Work Begins",
-        excerpt: "We've started laying the foundations for our first five tiny homes. The concrete work is progressing smoothly thanks to your generous donations.",
-        content: "Today marks a significant milestone in our Colorado Tiny Homes Initiative. After months of planning and preparation, we've officially broken ground on our first cluster of tiny homes. The foundation work for five homes is now underway, and we couldn't be more excited about this progress.\n\nThanks to the incredible generosity of our donors, we've been able to purchase all the necessary concrete, rebar, and foundation materials. Local contractors have volunteered their time to help with the specialized foundation work, ensuring that each home will have a solid, level base that will last for decades.\n\nThe foundations are being built to accommodate our sustainable design, with provisions for plumbing lines and electrical conduits. Each foundation includes proper drainage and insulation to keep the homes comfortable year-round in Colorado's varying climate.",
-        imageUrl: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=300",
-        date: new Date("2024-03-15")
+        title: "Land Clearing and Site Preparation Complete",
+        excerpt: "We've successfully cleared trees and leveled our 100-acre site near the Rio Grande River. The land is now ready for the next phase of development.",
+        content: "After months of planning and preparation, we've completed the initial site preparation on our 100-acre property near the Rio Grande River in Colorado. This marks an important first step in creating our tiny home community for individuals experiencing homelessness.\n\nOur team, with the help of local contractors and volunteers, has cleared the necessary trees while preserving the natural beauty of the area. We've carefully selected which trees to remove to create space for homes, roads, and community areas while maintaining privacy and the peaceful environment that will be so important for our future residents.\n\nThe land has been surveyed and leveled in key areas where we plan to build the first cluster of tiny homes. We've also identified the optimal locations for our community center, garden spaces, and the essential infrastructure we'll need.\n\nNow we're ready for our next major milestone: raising $20,000 to install a well and septic system. These critical infrastructure elements will provide clean water and proper waste management for the entire community.",
+        imageUrl: "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=300",
+        date: new Date("2024-12-01")
       },
       {
         id: randomUUID(),
-        title: "Solar System Installation",
-        excerpt: "The solar panels have arrived! Our team is installing the renewable energy systems that will power the entire tiny home community.",
-        content: "We're thrilled to announce that our solar energy systems have arrived and installation is underway! This represents a major step toward creating a truly sustainable community for our residents.\n\nEach tiny home will be equipped with a 3kW solar panel system, providing enough clean energy to power all basic needs including lighting, heating, cooling, and small appliances. The systems include battery storage to ensure power availability even during cloudy days or at night.\n\nOur solar installation was made possible through a combination of donor contributions and a partnership with a local renewable energy company that provided the systems at cost. This sustainable approach will keep ongoing utility costs minimal for residents while reducing our environmental impact.",
-        imageUrl: "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=300",
-        date: new Date("2024-03-08")
+        title: "First Goal: $20,000 for Well and Septic Installation",
+        excerpt: "Our immediate priority is raising funds for essential water and waste management infrastructure. Every donation brings us closer to breaking ground on construction.",
+        content: "With our land clearing complete, we're now focused on our most critical infrastructure need: installing a well and septic system. This $20,000 investment will provide the foundation for everything that follows.\n\nA reliable water source is absolutely essential for any residential community. Our planned well system will tap into the natural groundwater near the Rio Grande River, providing clean, safe drinking water for all residents. The system will be designed to support 50+ tiny homes and our community center.\n\nThe septic system will handle waste management for the entire community in an environmentally responsible way. We're working with local contractors who specialize in sustainable waste management systems that protect the natural environment while serving our residents' needs.\n\nOnce these systems are in place, we can begin construction on our first tiny homes. Every dollar donated goes directly toward this goal - remember, the land is already paid for, so 100% of your contribution goes to building infrastructure and homes.\n\nWe're so close to making this dream a reality. Help us reach our $20,000 goal and take the next big step toward housing our neighbors in need.",
+        imageUrl: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=300",
+        date: new Date("2024-11-15")
       },
       {
         id: randomUUID(),
-        title: "Community Partnerships",
-        excerpt: "We've partnered with local organizations to provide support services, job training, and mental health resources for our future residents.",
-        content: "Building homes is just the beginning of our mission. We believe that creating lasting change requires a comprehensive support system, which is why we've been working hard to establish partnerships with local service organizations.\n\nWe're proud to announce partnerships with several key organizations: the Colorado Department of Human Services for case management support, the local community college for job training programs, and a regional healthcare network for mental health and addiction services.\n\nThese partnerships ensure that our residents will have access to the resources they need to rebuild their lives successfully. From job placement assistance to counseling services, we're creating a true pathway out of homelessness, not just temporary shelter.\n\nAdditionally, we're working with local employers who have committed to providing job opportunities for our residents, helping create a complete support ecosystem.",
-        imageUrl: "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=300",
-        date: new Date("2024-02-28")
+        title: "Building Community Partnerships",
+        excerpt: "We're establishing partnerships with local organizations to provide comprehensive support services for our future residents.",
+        content: "While we prepare the physical infrastructure for our tiny home community, we're also building the network of support services that will help our residents succeed. Creating homes is just the first step - we want to create lasting pathways out of homelessness.\n\nWe're working closely with the Colorado Department of Human Services to develop case management services. Each resident will have access to personalized support plans that help them achieve their goals, whether that's finding employment, accessing healthcare, or developing life skills.\n\nOur partnership with the local community college will provide job training and educational opportunities right on-site. From construction and maintenance skills to computer literacy and financial planning, residents will have access to programs that build real-world skills.\n\nWe're also collaborating with regional healthcare providers to ensure mental health and addiction recovery services are available. We understand that homelessness is often connected to these challenges, and we want to provide comprehensive support.\n\nLocal employers have already expressed interest in hiring from our community, creating a pipeline from housing to employment. This holistic approach gives residents the best chance at achieving permanent housing and independence.\n\nThese partnerships cost nothing but create invaluable opportunities. They represent the community spirit that makes this project possible.",
+        imageUrl: "https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=300",
+        date: new Date("2024-10-30")
       }
     ];
 
@@ -110,6 +110,7 @@ export class MemStorage implements IStorage {
     const message: ContactMessage = {
       ...insertMessage,
       id,
+      subject: insertMessage.subject || null,
       createdAt: new Date()
     };
     this.contactMessages.set(id, message);
