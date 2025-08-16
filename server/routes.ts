@@ -2,7 +2,7 @@ import type { Express } from "express";
 import { createServer, type Server } from "http";
 import Stripe from "stripe";
 import { storage } from "./storage";
-import { insertContactMessageSchema, insertBlogPostSchema } from "@shared/schema";
+import { insertContactMessageSchema, insertBlogPostSchema, insertDonationSchema } from "@shared/schema";
 import { z } from "zod";
 
 if (!process.env.STRIPE_SECRET_KEY) {
@@ -79,6 +79,26 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
+  // Get donation total
+  app.get("/api/donations/total", async (req, res) => {
+    try {
+      const total = await storage.getTotalDonations();
+      res.json({ total });
+    } catch (error) {
+      res.status(500).json({ message: "Failed to fetch donation total" });
+    }
+  });
+
+  // Get all donations (for admin use)
+  app.get("/api/donations", async (req, res) => {
+    try {
+      const donations = await storage.getDonations();
+      res.json(donations);
+    } catch (error) {
+      res.status(500).json({ message: "Failed to fetch donations" });
+    }
+  });
+
   // Stripe payment route for donations
   app.post("/api/create-payment-intent", async (req, res) => {
     try {
@@ -87,8 +107,9 @@ export async function registerRoutes(app: Express): Promise<Server> {
         amount: Math.round(amount * 100), // Convert to cents
         currency: "usd",
         metadata: {
-          project: "Colorado Tiny Homes Initiative",
-          purpose: "Well and Septic Installation"
+          project: "Renewed Horizons Project",
+          purpose: "Well and Septic Installation",
+          amount: amount.toString()
         }
       });
       res.json({ clientSecret: paymentIntent.client_secret });
@@ -96,6 +117,28 @@ export async function registerRoutes(app: Express): Promise<Server> {
       res
         .status(500)
         .json({ message: "Error creating payment intent: " + error.message });
+    }
+  });
+
+  // Webhook to handle successful payments
+  app.post("/api/stripe-webhook", async (req, res) => {
+    try {
+      const event = req.body;
+      
+      if (event.type === 'payment_intent.succeeded') {
+        const paymentIntent = event.data.object;
+        const amount = (paymentIntent.amount / 100).toString(); // Convert cents to dollars
+        
+        await storage.createDonation({
+          amount,
+          stripePaymentIntentId: paymentIntent.id,
+          donorEmail: null // We don't collect email for anonymous donations
+        });
+      }
+      
+      res.json({ received: true });
+    } catch (error: any) {
+      res.status(500).json({ message: "Webhook error: " + error.message });
     }
   });
 

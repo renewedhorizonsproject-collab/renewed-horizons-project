@@ -1,6 +1,7 @@
 import Navigation from "@/components/navigation";
 import Hero from "@/components/hero";
 import Footer from "@/components/footer";
+import DonationProgress from "@/components/donation-progress";
 import { Link } from "wouter";
 import { CheckCircle, Users, Leaf, Home, Droplets, Mountain } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -39,7 +40,7 @@ export default function HomePage() {
               <div className="space-y-4">
                 <div className="flex items-center">
                   <CheckCircle className="text-primary text-xl mr-3" />
-                  <span className="text-gray-700">Nearly 100 acres of pristine Colorado land (already owned)</span>
+                  <span className="text-gray-700">Nearly 100 acres of pristine Colorado land</span>
                 </div>
                 <div className="flex items-center">
                   <Droplets className="text-primary text-xl mr-3" />
@@ -89,6 +90,11 @@ export default function HomePage() {
                 </CardDescription>
               </CardContent>
             </Card>
+          </div>
+          
+          {/* Current Progress */}
+          <div className="mb-12">
+            <DonationProgress goal={20000} showDetails={false} className="max-w-2xl mx-auto" />
           </div>
           
           <div className="text-center mt-12">

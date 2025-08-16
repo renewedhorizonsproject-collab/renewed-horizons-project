@@ -44,7 +44,7 @@ export default function Mission() {
             <div>
               <h2 className="text-3xl font-bold text-gray-800 mb-6">The Perfect Location</h2>
               <p className="text-gray-600 mb-6 leading-relaxed">
-                Our nearly 100-acre property in south-central Colorado is strategically located near the Rio Grande River, providing natural beauty, water access, and the peaceful environment essential for healing and growth. The land is already owned and paid for, ensuring 100% of donations go directly to construction and infrastructure.
+                Our nearly 100-acre property in south-central Colorado is strategically located near the Rio Grande River, providing natural beauty, water access, and the peaceful environment essential for healing and growth. This location allows us to focus donations on construction and infrastructure for the tiny homes community.
               </p>
               
               <div className="space-y-4 mb-8">
@@ -52,7 +52,7 @@ export default function Mission() {
                   <CheckCircle className="text-primary text-xl mr-3 mt-1 flex-shrink-0" />
                   <div>
                     <h4 className="font-semibold text-gray-800">Nearly 100 Acres of Pristine Land</h4>
-                    <p className="text-gray-600">Completely owned and debt-free, providing security for residents</p>
+                    <p className="text-gray-600">Providing security and space for a thriving community</p>
                   </div>
                 </div>
                 <div className="flex items-start">

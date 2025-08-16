@@ -126,7 +126,7 @@ export default function Contact() {
                   </CardHeader>
                   <CardContent>
                     <p className="text-gray-600 mb-4">
-                      "After dealing with homelessness myself as a young adult, I know the struggle and want to help others find stable housing. I purchased this land with my own resources so every donation goes directly to building homes - not administrative costs or land acquisition. This is my commitment to transparency and your trust."
+                      "After dealing with homelessness myself as a young adult, I know the struggle and want to help others find stable housing. I'm committed to transparency and using donations efficiently for infrastructure and construction, minimizing administrative costs. This is my commitment to your trust."
                     </p>
                     <div className="text-sm text-gray-500">
                       - Renewed Horizons Project Founder
@@ -306,7 +306,7 @@ export default function Contact() {
                 <div className="space-y-4">
                   <div>
                     <h4 className="font-semibold text-gray-800 mb-1">How much of my donation goes to building?</h4>
-                    <p className="text-sm text-gray-600">100% goes to construction since the land is already owned.</p>
+                    <p className="text-sm text-gray-600">The vast majority goes directly to construction and infrastructure.</p>
                   </div>
                   <div>
                     <h4 className="font-semibold text-gray-800 mb-1">Can I visit the site?</h4>

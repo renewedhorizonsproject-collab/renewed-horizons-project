@@ -1,4 +1,4 @@
-import { type User, type InsertUser, type BlogPost, type InsertBlogPost, type ContactMessage, type InsertContactMessage } from "@shared/schema";
+import { type User, type InsertUser, type BlogPost, type InsertBlogPost, type ContactMessage, type InsertContactMessage, type Donation, type InsertDonation } from "@shared/schema";
 import { randomUUID } from "crypto";
 
 export interface IStorage {
@@ -12,17 +12,23 @@ export interface IStorage {
   
   getContactMessages(): Promise<ContactMessage[]>;
   createContactMessage(message: InsertContactMessage): Promise<ContactMessage>;
+  
+  getDonations(): Promise<Donation[]>;
+  createDonation(donation: InsertDonation): Promise<Donation>;
+  getTotalDonations(): Promise<number>;
 }
 
 export class MemStorage implements IStorage {
   private users: Map<string, User>;
   private blogPosts: Map<string, BlogPost>;
   private contactMessages: Map<string, ContactMessage>;
+  private donations: Map<string, Donation>;
 
   constructor() {
     this.users = new Map();
     this.blogPosts = new Map();
     this.contactMessages = new Map();
+    this.donations = new Map();
     
     // Initialize with some sample blog posts
     this.initializeSampleData();
@@ -58,6 +64,42 @@ export class MemStorage implements IStorage {
 
     samplePosts.forEach(post => {
       this.blogPosts.set(post.id, post);
+    });
+
+    // Initialize with some sample donations to show progress
+    const sampleDonations: Donation[] = [
+      {
+        id: randomUUID(),
+        amount: "250.00",
+        stripePaymentIntentId: "pi_sample_1",
+        donorEmail: null,
+        createdAt: new Date("2024-12-10")
+      },
+      {
+        id: randomUUID(),
+        amount: "100.00",
+        stripePaymentIntentId: "pi_sample_2", 
+        donorEmail: null,
+        createdAt: new Date("2024-12-08")
+      },
+      {
+        id: randomUUID(),
+        amount: "500.00",
+        stripePaymentIntentId: "pi_sample_3",
+        donorEmail: null,
+        createdAt: new Date("2024-12-05")
+      },
+      {
+        id: randomUUID(),
+        amount: "75.00",
+        stripePaymentIntentId: "pi_sample_4",
+        donorEmail: null,
+        createdAt: new Date("2024-12-03")
+      }
+    ];
+
+    sampleDonations.forEach(donation => {
+      this.donations.set(donation.id, donation);
     });
   }
 
@@ -115,6 +157,30 @@ export class MemStorage implements IStorage {
     };
     this.contactMessages.set(id, message);
     return message;
+  }
+
+  async getDonations(): Promise<Donation[]> {
+    return Array.from(this.donations.values()).sort((a, b) => 
+      new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()
+    );
+  }
+
+  async createDonation(insertDonation: InsertDonation): Promise<Donation> {
+    const id = randomUUID();
+    const donation: Donation = {
+      ...insertDonation,
+      id,
+      stripePaymentIntentId: insertDonation.stripePaymentIntentId || null,
+      donorEmail: insertDonation.donorEmail || null,
+      createdAt: new Date()
+    };
+    this.donations.set(id, donation);
+    return donation;
+  }
+
+  async getTotalDonations(): Promise<number> {
+    const donations = Array.from(this.donations.values());
+    return donations.reduce((total, donation) => total + parseFloat(donation.amount), 0);
   }
 }
 

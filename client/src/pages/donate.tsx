@@ -1,5 +1,6 @@
 import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
+import DonationProgress from "@/components/donation-progress";
 import { useState, useEffect } from "react";
 import { useStripe, Elements, PaymentElement, useElements } from '@stripe/react-stripe-js';
 import { loadStripe } from '@stripe/stripe-js';
@@ -52,7 +53,7 @@ const CheckoutForm = ({ amount }: { amount: number }) => {
     } else {
       toast({
         title: "Payment Successful",
-        description: "Thank you for your donation to the Colorado Tiny Homes Initiative!",
+        description: "Thank you for your donation to the Renewed Horizons Project!",
       });
     }
   };
@@ -123,8 +124,13 @@ export default function Donate() {
           <div className="text-center mb-16">
             <h1 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6">Help Us Reach Our First Goal</h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-              We need $20,000 to install a well and septic system - the essential infrastructure that will allow us to start building tiny homes. Since we already own the land, 100% of your donation goes directly to this critical infrastructure.
+              We need $20,000 to install a well and septic system - the essential infrastructure that will allow us to start building tiny homes. Your donation goes directly toward this critical infrastructure and building homes for those in need.
             </p>
+          </div>
+
+          {/* Donation Progress Tracker */}
+          <div className="mb-16">
+            <DonationProgress goal={20000} />
           </div>
 
           <div className="grid lg:grid-cols-2 gap-12">
@@ -302,7 +308,7 @@ export default function Donate() {
                   </div>
                   
                   <p className="text-sm text-gray-600 mt-4 pt-4 border-t">
-                    Land costs: $0 (already owned by founder)
+                    Your donations fund infrastructure and home construction
                   </p>
                 </CardContent>
               </Card>
@@ -332,7 +338,7 @@ export default function Donate() {
                 </CardHeader>
                 <CardContent>
                   <p className="text-gray-600 mb-4">
-                    "After dealing with homelessness myself as a young adult, I know the struggle and want to help others find stable housing. I purchased this nearly 100-acre property with my own funds so every single donation goes directly to our $20,000 goal for well and septic installation—not land costs, not administrative overhead."
+                    "After dealing with homelessness myself as a young adult, I know the struggle and want to help others find stable housing. I'm committed to using donations efficiently for infrastructure and construction, with minimal administrative overhead going toward our $20,000 goal for well and septic installation."
                   </p>
                   <p className="text-sm text-gray-500 italic">
                     - Renewed Horizons Project Founder
