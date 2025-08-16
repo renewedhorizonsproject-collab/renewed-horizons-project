@@ -210,7 +210,7 @@ export default function Contact() {
                         <FormItem>
                           <FormLabel>Subject</FormLabel>
                           <FormControl>
-                            <Select onValueChange={field.onChange} value={field.value}>
+                            <Select onValueChange={field.onChange} value={field.value || ""}>
                               <SelectTrigger data-testid="select-subject">
                                 <SelectValue placeholder="Select a topic" />
                               </SelectTrigger>
