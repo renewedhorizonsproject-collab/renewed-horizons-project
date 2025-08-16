@@ -27,7 +27,7 @@ export default function Navigation() {
         <div className="flex justify-between items-center h-16">
           <Link href="/" className="flex items-center">
             <Home className="text-primary text-2xl mr-3" />
-            <span className="font-bold text-xl text-primary">Colorado Tiny Homes Initiative</span>
+            <span className="font-bold text-xl text-primary">Renewed Horizons Project</span>
           </Link>
           
           <div className="hidden md:block">

@@ -9,7 +9,7 @@ export default function Footer() {
           <div className="md:col-span-2">
             <div className="flex items-center mb-4">
               <Home className="text-primary text-2xl mr-3" />
-              <span className="font-bold text-xl">Colorado Tiny Homes Initiative</span>
+              <span className="font-bold text-xl">Renewed Horizons Project</span>
             </div>
             <p className="text-gray-300 mb-6 leading-relaxed">
               Building hope and creating homes for those experiencing homelessness. Every donation builds a brighter future for our community.
@@ -55,7 +55,7 @@ export default function Footer() {
         <div className="border-t border-gray-700 mt-12 pt-8">
           <div className="md:flex justify-between items-center">
             <div className="text-gray-300 mb-4 md:mb-0">
-              <p>&copy; 2024 Colorado Tiny Homes Initiative. All rights reserved.</p>
+              <p>&copy; 2024 Renewed Horizons Project. All rights reserved.</p>
               <p className="text-sm">EIN: [Tax ID Number] | 501(c)(3) Nonprofit Organization</p>
             </div>
             <div className="flex items-center">

@@ -34,12 +34,12 @@ export default function HomePage() {
             <div className="order-1 md:order-2">
               <h3 className="text-2xl font-bold text-gray-800 mb-4">The Land is Ready</h3>
               <p className="text-gray-600 mb-6 leading-relaxed">
-                We own 100 acres of beautiful land in Colorado near the Rio Grande River, and we've completed the initial site preparation. Trees have been cleared and the land is leveled and ready. Now we need to install water and septic systems before we can start building homes.
+                We own nearly 100 acres of beautiful land in Colorado near the Rio Grande River, and we've completed the initial site preparation. Trees have been cleared and the land is leveled and ready. Now we need to install water and septic systems before we can start building homes.
               </p>
               <div className="space-y-4">
                 <div className="flex items-center">
                   <CheckCircle className="text-primary text-xl mr-3" />
-                  <span className="text-gray-700">100 acres of pristine Colorado land (already owned)</span>
+                  <span className="text-gray-700">Nearly 100 acres of pristine Colorado land (already owned)</span>
                 </div>
                 <div className="flex items-center">
                   <Droplets className="text-primary text-xl mr-3" />

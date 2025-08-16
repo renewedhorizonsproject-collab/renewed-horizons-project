@@ -19,7 +19,7 @@ export default function Hero() {
               Building Hope, Creating Homes
             </h1>
             <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-              Help us reach our first milestone: $20,000 to install water and septic systems on our 100-acre Colorado property. Land preparation is complete - now we need essential infrastructure to start building tiny homes.
+              Help us reach our first milestone: $20,000 to install water and septic systems on our nearly 100-acre Colorado property. Land preparation is complete - now we need essential infrastructure to start building tiny homes.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 mb-8">
               <Link href="/donate">
@@ -45,7 +45,7 @@ export default function Hero() {
             </div>
             <div className="grid grid-cols-3 gap-6 pt-8">
               <div className="text-center">
-                <div className="text-2xl font-bold text-primary" data-testid="stat-acres">100</div>
+                <div className="text-2xl font-bold text-primary" data-testid="stat-acres">~100</div>
                 <div className="text-sm text-gray-600">Acres Ready</div>
               </div>
               <div className="text-center">

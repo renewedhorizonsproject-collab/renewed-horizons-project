@@ -332,10 +332,10 @@ export default function Donate() {
                 </CardHeader>
                 <CardContent>
                   <p className="text-gray-600 mb-4">
-                    "I purchased this 100-acre property with my own funds because I believe deeply in this mission. We've completed land clearing and preparation. Now every single donation goes directly to our $20,000 goal for well and septic installation—not land costs, not administrative overhead."
+                    "After dealing with homelessness myself as a young adult, I know the struggle and want to help others find stable housing. I purchased this nearly 100-acre property with my own funds so every single donation goes directly to our $20,000 goal for well and septic installation—not land costs, not administrative overhead."
                   </p>
                   <p className="text-sm text-gray-500 italic">
-                    - Colorado Tiny Homes Initiative Founder
+                    - Renewed Horizons Project Founder
                   </p>
                 </CardContent>
               </Card>

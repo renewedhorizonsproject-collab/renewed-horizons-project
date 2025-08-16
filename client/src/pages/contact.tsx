@@ -79,11 +79,11 @@ export default function Contact() {
                     <h3 className="text-lg font-semibold text-gray-800 mb-2">Email Us</h3>
                     <p className="text-gray-600 mb-2">Get in touch for questions, partnerships, or volunteer opportunities</p>
                     <a 
-                      href="mailto:info@coloradotinyhomes.org" 
+                      href="mailto:renewedhorizonsproject@gmail.com" 
                       className="text-primary font-medium hover:text-primary/80 transition duration-200"
                       data-testid="link-email"
                     >
-                      info@coloradotinyhomes.org
+                      renewedhorizonsproject@gmail.com
                     </a>
                   </div>
                 </div>
@@ -126,10 +126,10 @@ export default function Contact() {
                   </CardHeader>
                   <CardContent>
                     <p className="text-gray-600 mb-4">
-                      "I purchased this land with my own resources because I believe in this mission. Every donation goes directly to building homes - not administrative costs or land acquisition. This is my commitment to transparency and your trust."
+                      "After dealing with homelessness myself as a young adult, I know the struggle and want to help others find stable housing. I purchased this land with my own resources so every donation goes directly to building homes - not administrative costs or land acquisition. This is my commitment to transparency and your trust."
                     </p>
                     <div className="text-sm text-gray-500">
-                      - Colorado Tiny Homes Initiative Founder
+                      - Renewed Horizons Project Founder
                     </div>
                   </CardContent>
                 </Card>
