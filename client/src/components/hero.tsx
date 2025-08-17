@@ -49,7 +49,7 @@ export default function Hero() {
                 <div className="text-sm text-gray-600">Acres Ready</div>
               </div>
               <div className="text-center">
-                <div className="text-2xl font-bold text-primary" data-testid="stat-goal">$20K</div>
+                <div className="text-2xl font-bold text-primary" data-testid="stat-goal">$100K</div>
                 <div className="text-sm text-gray-600">First Goal</div>
               </div>
               <div className="text-center">
