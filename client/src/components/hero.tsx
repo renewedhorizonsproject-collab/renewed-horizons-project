@@ -19,7 +19,7 @@ export default function Hero() {
               Building Hope, Creating Homes
             </h1>
             <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-              Help us reach our first milestone: $20,000 to install water and septic systems on our nearly 100-acre Colorado property. Land preparation is complete - now we need essential infrastructure to start building tiny homes.
+              Help us reach our first milestone: $100,000 to purchase nearly 100 acres of beautiful Colorado land near the Rio Grande River. Once we secure the land, we'll immediately begin infrastructure development and building tiny homes for those in need.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 mb-8">
               <Link href="/donate">
