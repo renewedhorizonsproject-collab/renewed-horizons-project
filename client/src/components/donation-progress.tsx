@@ -44,7 +44,7 @@ export default function DonationProgress({
           Donation Progress
         </CardTitle>
         <CardDescription>
-          Help us reach our goal for well and septic installation
+          Help us reach our $100,000 goal to purchase the land
         </CardDescription>
       </CardHeader>
       <CardContent className="space-y-6">

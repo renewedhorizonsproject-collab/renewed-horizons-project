@@ -47,8 +47,8 @@ export default function HomePage() {
                   <span className="text-gray-700">Near Rio Grande River for water access</span>
                 </div>
                 <div className="flex items-center">
-                  <Mountain className="text-primary text-xl mr-3" />
-                  <span className="text-gray-700">Peaceful mountain setting for healing</span>
+                  <Leaf className="text-primary text-xl mr-3" />
+                  <span className="text-gray-700">Peaceful rural setting for healing and growth</span>
                 </div>
               </div>
             </div>
