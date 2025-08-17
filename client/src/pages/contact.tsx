@@ -126,7 +126,7 @@ export default function Contact() {
                   </CardHeader>
                   <CardContent>
                     <p className="text-gray-600 mb-4">
-                      "After dealing with homelessness myself as a young adult, I know the struggle and want to help others find stable housing. I'm committed to transparency and using donations efficiently for infrastructure and construction, minimizing administrative costs. This is my commitment to your trust."
+                      "After dealing with homelessness myself in the past, I understand the struggle of getting out of that hole. Sometimes all you need is a helping hand. Now, let's end homelessness one tiny home at a time."
                     </p>
                     <div className="text-sm text-gray-500">
                       - Renewed Horizons Project Founder
