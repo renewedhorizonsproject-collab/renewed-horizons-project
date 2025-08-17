@@ -66,35 +66,49 @@ export class MemStorage implements IStorage {
       this.blogPosts.set(post.id, post);
     });
 
-    // Initialize with some sample donations to show progress
+    // Initialize with some sample donations to show progress toward $100,000 goal
     const sampleDonations: Donation[] = [
       {
         id: randomUUID(),
-        amount: "250.00",
+        amount: "5000.00",
         stripePaymentIntentId: "pi_sample_1",
         donorEmail: null,
         createdAt: new Date("2024-12-10")
       },
       {
         id: randomUUID(),
-        amount: "100.00",
+        amount: "2500.00",
         stripePaymentIntentId: "pi_sample_2", 
         donorEmail: null,
         createdAt: new Date("2024-12-08")
       },
       {
         id: randomUUID(),
-        amount: "500.00",
+        amount: "10000.00",
         stripePaymentIntentId: "pi_sample_3",
         donorEmail: null,
         createdAt: new Date("2024-12-05")
       },
       {
         id: randomUUID(),
-        amount: "75.00",
+        amount: "1500.00",
         stripePaymentIntentId: "pi_sample_4",
         donorEmail: null,
         createdAt: new Date("2024-12-03")
+      },
+      {
+        id: randomUUID(),
+        amount: "7500.00",
+        stripePaymentIntentId: "pi_sample_5",
+        donorEmail: null,
+        createdAt: new Date("2024-11-28")
+      },
+      {
+        id: randomUUID(),
+        amount: "1983.00",
+        stripePaymentIntentId: "pi_sample_6",
+        donorEmail: null,
+        createdAt: new Date("2024-11-25")
       }
     ];
 
