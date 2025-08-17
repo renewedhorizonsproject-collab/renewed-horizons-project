@@ -9,7 +9,7 @@ export default function Mission() {
   return (
     <div className="min-h-screen">
       <Navigation />
-      
+
       <div className="pt-24 pb-20 bg-gradient-to-b from-green-50 to-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
@@ -46,7 +46,7 @@ export default function Mission() {
               <p className="text-gray-600 mb-6 leading-relaxed">
                 We've identified nearly 100 acres in south-central Colorado strategically located near the Rio Grande River, providing natural beauty, water access, and the peaceful environment essential for healing and growth. Our first goal is raising $100,000 to purchase this land and begin construction.
               </p>
-              
+
               <div className="space-y-4 mb-8">
                 <div className="flex items-start">
                   <CheckCircle className="text-primary text-xl mr-3 mt-1 flex-shrink-0" />
@@ -103,7 +103,7 @@ export default function Mission() {
                   </ul>
                 </CardContent>
               </Card>
-              
+
               <Card className="bg-neutral">
                 <CardHeader className="text-center">
                   <Building className="text-primary text-4xl mx-auto mb-4" />
@@ -123,7 +123,7 @@ export default function Mission() {
                   </ul>
                 </CardContent>
               </Card>
-              
+
               <Card className="bg-neutral">
                 <CardHeader className="text-center">
                   <Leaf className="text-primary text-4xl mx-auto mb-4" />
@@ -176,7 +176,7 @@ export default function Mission() {
                   </div>
                 </div>
               </div>
-              
+
               <div>
                 <h3 className="text-xl font-semibold text-primary mb-6">Community Partnerships</h3>
                 <div className="space-y-4">
@@ -242,7 +242,7 @@ export default function Mission() {
           </div>
         </div>
       </div>
-      
+
       <Footer />
     </div>
   );
