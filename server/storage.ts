@@ -5,14 +5,14 @@ export interface IStorage {
   getUser(id: string): Promise<User | undefined>;
   getUserByUsername(username: string): Promise<User | undefined>;
   createUser(user: InsertUser): Promise<User>;
-  
+
   getBlogPosts(): Promise<BlogPost[]>;
   getBlogPost(id: string): Promise<BlogPost | undefined>;
   createBlogPost(post: InsertBlogPost): Promise<BlogPost>;
-  
+
   getContactMessages(): Promise<ContactMessage[]>;
   createContactMessage(message: InsertContactMessage): Promise<ContactMessage>;
-  
+
   getDonations(): Promise<Donation[]>;
   createDonation(donation: InsertDonation): Promise<Donation>;
   getTotalDonations(): Promise<number>;
@@ -29,7 +29,7 @@ export class MemStorage implements IStorage {
     this.blogPosts = new Map();
     this.contactMessages = new Map();
     this.donations = new Map();
-    
+
     // Initialize with some sample blog posts
     this.initializeSampleData();
   }
@@ -40,15 +40,15 @@ export class MemStorage implements IStorage {
         id: randomUUID(),
         title: "Land Clearing and Site Preparation Complete",
         excerpt: "We've successfully cleared trees and leveled our nearly 100-acre site near the Rio Grande River. The land is now ready for the next phase of development.",
-        content: "After months of planning and preparation, we've completed the initial site preparation on our nearly 100-acre property near the Rio Grande River in Colorado. This marks an important first step in creating our tiny home community for individuals experiencing homelessness.\n\nOur team, with the help of local contractors and volunteers, has cleared the necessary trees while preserving the natural beauty of the area. We've carefully selected which trees to remove to create space for homes, roads, and community areas while maintaining privacy and the peaceful environment that will be so important for our future residents.\n\nThe land has been surveyed and leveled in key areas where we plan to build the first cluster of tiny homes. We've also identified the optimal locations for our community center, garden spaces, and the essential infrastructure we'll need.\n\nNow we're ready for our next major milestone: raising $20,000 to install a well and septic system. These critical infrastructure elements will provide clean water and proper waste management for the entire community.",
+        content: "After months of planning and preparation, we've completed the initial site preparation on our nearly 100-acre property near the Rio Grande River in Colorado. This marks an important first step in creating our tiny home community for individuals experiencing homelessness.\n\nOur team, with the help of local contractors and volunteers, has cleared the necessary trees while preserving the natural beauty of the area. We've carefully selected which trees to remove to create space for homes, roads, and community areas while maintaining privacy and the peaceful environment that will be so important for our future residents.\n\nThe land has been surveyed and leveled in key areas where we plan to build the first cluster of tiny homes. We've also identified the optimal locations for our community center, garden spaces, and the essential infrastructure we'll need.\n\nNow we're ready for our next major milestone: raising $100,000 to purchase the land for our community. This is our primary fundraising goal. Once the land is secured, all funds will go towards materials, septic, well, and other essential infrastructure.",
         imageUrl: "https://images.unsplash.com/photo-1500964757637-c85e8a162699?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=300",
         date: new Date("2024-12-01")
       },
       {
         id: randomUUID(),
-        title: "First Goal: $20,000 for Well and Septic Installation",
-        excerpt: "Our immediate priority is raising funds for essential water and waste management infrastructure. Every donation brings us closer to breaking ground on construction.",
-        content: "With our land clearing complete, we're now focused on our most critical infrastructure need: installing a well and septic system. This $20,000 investment will provide the foundation for everything that follows.\n\nA reliable water source is absolutely essential for any residential community. Our planned well system will tap into the natural groundwater near the Rio Grande River, providing clean, safe drinking water for all residents. The system will be designed to support 50+ tiny homes and our community center.\n\nThe septic system will handle waste management for the entire community in an environmentally responsible way. We're working with local contractors who specialize in sustainable waste management systems that protect the natural environment while serving our residents' needs.\n\nOnce these systems are in place, we can begin construction on our first tiny homes. Every dollar donated goes directly toward this goal - remember, the land is already paid for, so 100% of your contribution goes to building infrastructure and homes.\n\nWe're so close to making this dream a reality. Help us reach our $20,000 goal and take the next big step toward housing our neighbors in need.",
+        title: "Our First Goal: $100,000 to Purchase Land",
+        excerpt: "Our immediate priority is raising funds to purchase 100 acres of land. Every donation brings us closer to securing this vital resource for our community.",
+        content: "With our vision set and our community ready, our most critical first step is acquiring the land. We need to raise $100,000 to purchase the 100-acre property that will serve as the foundation for our tiny home community.\n\nThis land, located near the Rio Grande River, offers a serene and accessible environment for our future residents. Securing it is paramount to the project's success. Once the land is purchased, all subsequent donations will be directed towards the essential infrastructure such as a well, septic systems, and the construction of the tiny homes themselves.\n\nWe are incredibly grateful for the $28,483 we have already received towards this goal. Your generosity is already making a significant impact. Help us reach our $100,000 target and take the crucial step in providing stable housing for those in need.",
         imageUrl: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=300",
         date: new Date("2024-11-15")
       },

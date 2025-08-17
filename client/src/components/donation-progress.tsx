@@ -10,7 +10,7 @@ interface DonationProgressProps {
 }
 
 export default function DonationProgress({ 
-  goal = 20000, 
+  goal = 100000, 
   showDetails = true,
   className = ""
 }: DonationProgressProps) {
@@ -99,18 +99,18 @@ export default function DonationProgress({
                 This Will Fund:
               </h4>
               <ul className="space-y-2 text-sm text-gray-600">
-                <li>• Professional well drilling and water system installation</li>
-                <li>• Complete septic system and waste management infrastructure</li>
-                <li>• Permits and professional inspections</li>
-                <li>• Essential groundwork for tiny home construction</li>
+                <li>• Purchase of nearly 100 acres in Colorado near the Rio Grande River</li>
+                <li>• Legal fees and closing costs for land acquisition</li>
+                <li>• Initial site surveys and permits</li>
+                <li>• Foundation for building our tiny home community</li>
               </ul>
             </div>
 
             {/* Impact message */}
             <div className="text-center p-4 bg-primary text-white rounded-lg">
               <p className="text-sm">
-                Once we reach our goal, we can begin building the first tiny homes 
-                and providing safe housing for individuals experiencing homelessness.
+                Once we reach our goal, we will purchase the land and immediately begin 
+                infrastructure development, followed by building the first tiny homes.
               </p>
             </div>
           </>

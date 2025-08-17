@@ -122,15 +122,15 @@ export default function Donate() {
       <div className="pt-24 pb-20 bg-gradient-to-b from-green-50 to-neutral">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h1 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6">Help Us Reach Our First Goal</h1>
+            <h1 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6">Help Us Purchase the Land</h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-              We need $20,000 to install a well and septic system - the essential infrastructure that will allow us to start building tiny homes. Your donation goes directly toward this critical infrastructure and building homes for those in need.
+              We need $100,000 to purchase nearly 100 acres in Colorado near the Rio Grande River. Once we secure the land, we'll immediately begin infrastructure development and building tiny homes for those in need.
             </p>
           </div>
 
           {/* Donation Progress Tracker */}
           <div className="mb-16">
-            <DonationProgress goal={20000} />
+            <DonationProgress goal={100000} />
           </div>
 
           <div className="grid lg:grid-cols-2 gap-12">
@@ -252,8 +252,8 @@ export default function Donate() {
                       <Hammer className="text-white" />
                     </div>
                     <div>
-                      <div className="font-semibold text-gray-800">$50 - Well Installation</div>
-                      <div className="text-sm text-gray-600">Helps fund drilling and water system setup</div>
+                      <div className="font-semibold text-gray-800">$100 - Land Purchase Fund</div>
+                      <div className="text-sm text-gray-600">Every dollar brings us closer to owning the land</div>
                     </div>
                   </div>
                   <div className="flex items-center">
@@ -261,8 +261,8 @@ export default function Donate() {
                       <Wrench className="text-white" />
                     </div>
                     <div>
-                      <div className="font-semibold text-gray-800">$250 - Septic System</div>
-                      <div className="text-sm text-gray-600">Essential waste management infrastructure</div>
+                      <div className="font-semibold text-gray-800">$500 - Significant Impact</div>
+                      <div className="text-sm text-gray-600">Major contribution toward land acquisition</div>
                     </div>
                   </div>
                   <div className="flex items-center">
@@ -270,8 +270,8 @@ export default function Donate() {
                       <Zap className="text-white" />
                     </div>
                     <div>
-                      <div className="font-semibold text-gray-800">$500 - Infrastructure Fund</div>
-                      <div className="text-sm text-gray-600">Major contribution toward our $20K goal</div>
+                      <div className="font-semibold text-gray-800">$1,000 - Game Changer</div>
+                      <div className="text-sm text-gray-600">Substantial step toward our $100K goal</div>
                     </div>
                   </div>
                 </CardContent>
@@ -284,31 +284,31 @@ export default function Donate() {
                 </CardHeader>
                 <CardContent className="space-y-3">
                   <div className="flex justify-between items-center">
-                    <span className="text-gray-600">Well Installation</span>
-                    <span className="font-semibold text-gray-800">60%</span>
+                    <span className="text-gray-600">Land Purchase</span>
+                    <span className="font-semibold text-gray-800">85%</span>
                   </div>
                   <div className="w-full bg-gray-200 rounded-full h-2">
-                    <div className="bg-primary h-2 rounded-full" style={{width: "60%"}}></div>
+                    <div className="bg-primary h-2 rounded-full" style={{width: "85%"}}></div>
                   </div>
                   
                   <div className="flex justify-between items-center">
-                    <span className="text-gray-600">Septic System</span>
-                    <span className="font-semibold text-gray-800">30%</span>
-                  </div>
-                  <div className="w-full bg-gray-200 rounded-full h-2">
-                    <div className="bg-accent h-2 rounded-full" style={{width: "30%"}}></div>
-                  </div>
-                  
-                  <div className="flex justify-between items-center">
-                    <span className="text-gray-600">Permits & Professional Services</span>
+                    <span className="text-gray-600">Legal & Closing Costs</span>
                     <span className="font-semibold text-gray-800">10%</span>
                   </div>
                   <div className="w-full bg-gray-200 rounded-full h-2">
-                    <div className="bg-secondary h-2 rounded-full" style={{width: "10%"}}></div>
+                    <div className="bg-accent h-2 rounded-full" style={{width: "10%"}}></div>
+                  </div>
+                  
+                  <div className="flex justify-between items-center">
+                    <span className="text-gray-600">Initial Site Surveys</span>
+                    <span className="font-semibold text-gray-800">5%</span>
+                  </div>
+                  <div className="w-full bg-gray-200 rounded-full h-2">
+                    <div className="bg-secondary h-2 rounded-full" style={{width: "5%"}}></div>
                   </div>
                   
                   <p className="text-sm text-gray-600 mt-4 pt-4 border-t">
-                    Your donations fund infrastructure and home construction
+                    Your donations secure the foundation for our community
                   </p>
                 </CardContent>
               </Card>

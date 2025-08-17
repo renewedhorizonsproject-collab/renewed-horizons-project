@@ -33,9 +33,9 @@ export default function HomePage() {
               />
             </div>
             <div className="order-1 md:order-2">
-              <h3 className="text-2xl font-bold text-gray-800 mb-4">The Land is Ready</h3>
+              <h3 className="text-2xl font-bold text-gray-800 mb-4">The Perfect Location</h3>
               <p className="text-gray-600 mb-6 leading-relaxed">
-                We own nearly 100 acres of beautiful land in Colorado near the Rio Grande River, and we've completed the initial site preparation. Trees have been cleared and the land is leveled and ready. Now we need to install water and septic systems before we can start building homes.
+                We've identified nearly 100 acres of beautiful land in Colorado near the Rio Grande River. This peaceful location will provide the perfect setting for our tiny home community. Our first goal is raising $100,000 to purchase this land and begin building homes for those in need.
               </p>
               <div className="space-y-4">
                 <div className="flex items-center">
@@ -94,7 +94,7 @@ export default function HomePage() {
           
           {/* Current Progress */}
           <div className="mb-12">
-            <DonationProgress goal={20000} showDetails={false} className="max-w-2xl mx-auto" />
+            <DonationProgress goal={100000} showDetails={false} className="max-w-2xl mx-auto" />
           </div>
           
           <div className="text-center mt-12">

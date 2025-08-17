@@ -44,7 +44,7 @@ export default function Mission() {
             <div>
               <h2 className="text-3xl font-bold text-gray-800 mb-6">The Perfect Location</h2>
               <p className="text-gray-600 mb-6 leading-relaxed">
-                Our nearly 100-acre property in south-central Colorado is strategically located near the Rio Grande River, providing natural beauty, water access, and the peaceful environment essential for healing and growth. This location allows us to focus donations on construction and infrastructure for the tiny homes community.
+                We've identified nearly 100 acres in south-central Colorado strategically located near the Rio Grande River, providing natural beauty, water access, and the peaceful environment essential for healing and growth. Our first goal is raising $100,000 to purchase this land and begin construction.
               </p>
               
               <div className="space-y-4 mb-8">
